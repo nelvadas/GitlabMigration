@@ -1,0 +1,5 @@
+# Backups hold passwords, tokens and keys: never commit them
+backups/
+.env
+# Results of the checks before and after the migration
+checks/
